@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>GALAXY STRIKE — Space Shooter</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+    <div id="wrap">
+        <header>
+            <h1>✦ GALAXY STRIKE ✦</h1>
+            <div class="hud">
+                <div class="stat">SCORE <b id="score">0</b></div>
+                <div class="stat">BEST <b id="best">0</b></div>
+                <div class="stat">LIVES <b id="lives">3</b></div>
+                <div class="stat">WAVE <b id="wave">1</b></div>
+            </div>
+        </header>
+        <canvas id="game" width="950" height="650"></canvas>
+        <div id="bar">
+            <div class="hint">Move: ← → / A D · Shoot: SPACE · Pause: P</div>
+            <div class="buttons"><button id="pauseBtn">Ⅱ PAUSE</button><button id="soundBtn">♫ SOUND ON</button><button
+                    id="restartBtn">↻ RESTART</button></div>
+        </div>
+    </div>
+    <div class="touch"><button id="leftBtn">◀</button><button id="fireBtn">● FIRE</button><button
+            id="rightBtn">▶</button></div>
+    <div class="overlay" id="startOverlay">
+        <div class="panel">
+            <h2>GALAXY STRIKE</h2>
+            <p>Defend the galaxy, defeat the villains, and survive every wave. Watch out for the boss!</p><button
+                id="startBtn">START GAME</button>
+        </div>
+    </div>
+    <div class="overlay hidden" id="endOverlay">
+        <div class="panel">
+            <h2 id="endTitle">GAME OVER</h2>
+            <p id="endText"></p><button id="againBtn">PLAY AGAIN</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>

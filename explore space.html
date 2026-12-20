@@ -1,0 +1,271 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Space</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="explore-space.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>🚀 Explore Space</h1>
+    <p>Discover the most fascinating objects and mysteries hidden across the universe.</p>
+</header>
+
+<section class="grid">
+
+    <div class="item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Sag_A%2A.jpg" alt="Sagittarius A*">
+        <div class="content">
+            <h2>Sagittarius A*</h2>
+            <p>The supermassive black hole at the center of our Milky Way galaxy.</p>
+            <button onclick="viewDetails('Sagittarius A*')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://cdn.britannica.com/58/181858-050-44CDC017/conception-Artist-Cygnus-X-1-black-hole-companion.jpg" alt="Cygnus X-1">
+        <div class="content">
+            <h2>Cygnus X-1</h2>
+            <p>One of the strongest known X-ray sources in our galaxy.</p>
+            <button onclick="viewDetails('Cygnus X-1')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Messier_87_Hubble_WikiSky.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Messier 87">
+        <div class="content">
+            <h2>Messier 87*</h2>
+            <p>A famous supermassive black hole photographed by the Event Horizon Telescope.</p>
+            <button onclick="viewDetails('Messier 87*')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSRK22NFOPemSGokUJQzcsLUG1PWmQPJwG9G6iQoNKaxM46lSc6pdi1Ww7&s=10" alt="TON 618">
+        <div class="content">
+            <h2>TON 618</h2>
+            <p>An enormous quasar powered by one of the most massive black holes known.</p>
+            <button onclick="viewDetails('TON 618')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=85" alt="Phoenix A">
+        <div class="content">
+            <h2>Phoenix A</h2>
+            <p>A gigantic black hole associated with the Phoenix galaxy cluster.</p>
+            <button onclick="viewDetails('Phoenix A')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Holmberg_15A_chandra.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Holmberg 15A">
+        <div class="content">
+            <h2>Holmberg 15A*</h2>
+            <p>A giant black hole located in the center of the galaxy Holmberg 15A.</p>
+            <button onclick="viewDetails('Holmberg 15A*')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/ESO_243-49_%28HST%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="HLX-1">
+        <div class="content">
+            <h2>HLX-1</h2>
+            <p>A remarkable intermediate-mass black hole candidate.</p>
+            <button onclick="viewDetails('HLX-1')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://cdn.mos.cms.futurecdn.net/QHvQLhnFjrD6RgWgyZSHRn-1920-80.jpg" alt="Mercury">
+        <div class="content">
+            <h2>Mercury</h2>
+            <p>The smallest planet and closest to the Sun.</p>
+            <button onclick="viewDetails('Mercury')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://media.wired.com/photos/5e59ad2b79c7100008eb6ae8/master/w_1600%2Cc_limit/photo_space_venus_1_S91-50688.jpg" alt="Venus">
+        <div class="content">
+            <h2>Venus</h2>
+            <p>A scorching planet with a thick carbon-dioxide atmosphere.</p>
+            <button onclick="viewDetails('Venus')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/330px-Meteosat-12-fci-march-equinox-2025-noon.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Earth">
+        <div class="content">
+            <h2>Earth</h2>
+            <p>Our home planet, with liquid water and known life.</p>
+            <button onclick="viewDetails('Earth')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://space-facts.com/wp-content/uploads/mars.jpg" alt="Mars">
+        <div class="content">
+            <h2>Mars</h2>
+            <p>The red planet, home to giant volcanoes and ancient river valleys.</p>
+            <button onclick="viewDetails('Mars')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter_OPAL_2024.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Jupiter">
+        <div class="content">
+            <h2>Jupiter</h2>
+            <p>The Solar System's largest planet, famous for its Great Red Spot.</p>
+            <button onclick="viewDetails('Jupiter')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcS7jFwfCUZN1unrzFz2g8YVW9ajUqoaY46TUMCY_wWrzUObvsAGGPqI5u&s=10" alt="Saturn">
+        <div class="content">
+            <h2>Saturn</h2>
+            <p>A gas giant surrounded by spectacular rings.</p>
+            <button onclick="viewDetails('Saturn')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://ichef.bbci.co.uk/images/ic/480xn/p0257vk5.jpg.webp" alt="Uranus">
+        <div class="content">
+            <h2>Uranus</h2>
+            <p>An ice giant that rotates almost on its side.</p>
+            <button onclick="viewDetails('Uranus')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://cdn.mos.cms.futurecdn.net/PezBzd9Fehsq9XWgWMauVV.jpg" alt="Neptune">
+        <div class="content">
+            <h2>Neptune</h2>
+            <p>A distant blue ice giant with extremely fast winds.</p>
+            <button onclick="viewDetails('Neptune')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0304.jpg" alt="The Sun">
+        <div class="content">
+            <h2>The Sun</h2>
+            <p>The star at the centre of our Solar System.</p>
+            <button onclick="viewDetails('The Sun')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://www.star-facts.com/wp-content/uploads/2019/09/Sirius-star.webp" alt="Sirius">
+        <div class="content">
+            <h2>Sirius</h2>
+            <p>The brightest star in Earth's night sky.</p>
+            <button onclick="viewDetails('Sirius')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://static.scientificamerican.com/dam/asset/276d40a1-b75f-4ad2-baf9-318c8d46dd54/btlgsb.jpg?m=1791312449.982&w=600" alt="Betelgeuse">
+        <div class="content">
+            <h2>Betelgeuse</h2>
+            <p>A red supergiant star in the constellation Orion.</p>
+            <button onclick="viewDetails('Betelgeuse')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://cdn.mos.cms.futurecdn.net/DvqESJ7TSEU2HbrocQe9NL.jpg" alt="Polaris">
+        <div class="content">
+            <h2>Polaris</h2>
+            <p>The North Star, close to the north celestial pole.</p>
+            <button onclick="viewDetails('Polaris')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEir5o4R9TSsnXgiqBUJJvsch3DIFpohq8CJOtJ7RceQ&s=10" alt="V404 Cygni">
+        <div class="content">
+            <h2>V404 Cygni</h2>
+            <p>A black-hole binary known for powerful outbursts.</p>
+            <button onclick="viewDetails('V404 Cygni')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/NGC_1277_viewed_by_Hubble.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="NGC 1277">
+        <div class="content">
+            <h2>NGC 1277*</h2>
+            <p>A compact galaxy studied for its unusually massive central black hole.</p>
+            <button onclick="viewDetails('NGC 1277*')">View Details</button>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6B5SxxIgsrKeQlzGlEjPaZVmHEFBuAmILte6vdTTOHA&s=10" alt="LMC X-1">
+        <div class="content">
+            <h2>LMC X-1</h2>
+            <p>An X-ray binary containing a stellar-mass black hole.</p>
+            <button onclick="viewDetails('LMC X-1')">View Details</button>
+        </div>
+    </div>
+
+</section>
+
+<div class="modal" id="detailsModal">
+
+    <div class="modal-box">
+
+        <span class="close" onclick="closeDetails()">&times;</span>
+
+        <img id="modalImage" src="" alt="Space Object">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <div class="info">
+
+            <div class="info-box">
+                <strong>Type</strong>
+                <span id="modalType"></span>
+            </div>
+
+            <div class="info-box">
+                <strong>Location</strong>
+                <span id="modalLocation"></span>
+            </div>
+
+            <div class="info-box">
+                <strong>Mass</strong>
+                <span id="modalMass"></span>
+            </div>
+
+            <div class="info-box">
+                <strong>Distance</strong>
+                <span id="modalDistance"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>🌌 Explore the universe and discover its incredible mysteries.</p>
+    <p>&copy; 2026 Space-Y. All Rights Reserved.</p>
+    <p>Images belong to their respective owners.</p>
+</footer>
+
+<script src="explore-space.js"></script>
+
+</body>
+</html>
